@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
@@ -7,7 +7,7 @@ import { itemsToGeoJSON } from '../src/lib/geo';
 import { LANGS, pick } from '../src/lib/i18n';
 import { eligibleQuizItems, validateEarliestUse } from '../src/lib/quiz';
 import { shareContent, SHARE_LANGUAGES } from '../src/lib/share';
-import { itemMeta } from '../src/lib/seo';
+import { homeMeta, itemMeta } from '../src/lib/seo';
 import type { AtlasItem } from '../src/lib/types';
 
 function entry(id: string): AtlasItem {
@@ -85,5 +85,18 @@ test('direct quiz generation rejects incomplete Spanish and Japanese evidence', 
     Reflect.deleteProperty(item.earliest_use, `explanation_${lang}`);
     assert.ok(validateEarliestUse(item).some((error) => error.includes('ES/JA')));
     assert.throws(() => eligibleQuizItems([item]), /ES\/JA/);
+  }
+});
+
+test('all localized page descriptions contain 25–160 characters', () => {
+  const ids = readdirSync(new URL('../data/items/', import.meta.url))
+    .filter((file) => file.endsWith('.json'))
+    .map((file) => file.slice(0, -5));
+  for (const lang of LANGS) {
+    const pages = [homeMeta(lang, ids.length), ...ids.map((id) => itemMeta(lang, entry(id)))];
+    for (const page of pages) {
+      const length = [...page.description].length;
+      assert.ok(length >= 25 && length <= 160, `${lang} ${page.path}: ${length} characters`);
+    }
   }
 });

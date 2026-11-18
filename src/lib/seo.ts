@@ -37,11 +37,11 @@ export function homeMeta(lang: Lang, count: number): PageMeta {
     },
     en: {
       title: `${SITE_NAME} — A world map of when and where everyday objects began`,
-      description: `Explore when and where ${count} everyday objects — the pencil, toothbrush, zipper, light bulb and more — were invented, patented, mass-produced and popularised, on an interactive world map and timeline. Every entry is sourced.`,
+      description: `Explore the origins of ${count} everyday objects on an interactive world map and timeline, from invention to everyday use. Every entry includes sources.`,
     },
     es: {
       title: `${SITE_NAME} — Un mapa de cuándo y dónde nacieron los objetos cotidianos`,
-      description: `Explora cuándo y dónde se inventaron, patentaron, produjeron y popularizaron ${count} objetos cotidianos en un mapa y una línea de tiempo. Cada entrada tiene fuentes.`,
+      description: `Explora el origen de ${count} objetos cotidianos en un mapa y una línea de tiempo, desde su invención hasta su uso diario. Cada entrada incluye fuentes.`,
     },
     ja: {
       title: `${SITE_NAME} — 日常のものが始まった時と場所の世界地図`,
