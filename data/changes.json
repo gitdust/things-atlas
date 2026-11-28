@@ -358,5 +358,13 @@
     "en": "Remove the stirrup from the everyday-object scope and drop the separate wok entry because it overlaps with the frying pan. After these changes and additions, the atlas contains 163 entries.",
     "es": "Retirar el estribo por quedar fuera del ámbito de los objetos cotidianos y eliminar la entrada independiente del wok por su solapamiento con la sartén. Tras los ajustes y las incorporaciones, el atlas reúne 163 entradas.",
     "ja": "日常用品の収録範囲に合わせて鐙を削除し、フライパンと重複する中華鍋の独立項目を取り下げた。今回の整理と追加により、全163項目となった。"
+  },
+  {
+    "id": "release-router-alarm-gas-stove",
+    "afterVersion": "1.1.0",
+    "zh": "新增 Wi-Fi 路由器、烟雾报警器和家用燃气灶，补齐四语历史节点、地点与来源；家用燃气灶标明早期记载并不唯一。目录增至 166 项，这三条暂无配图。",
+    "en": "Add the Wi-Fi router, smoke alarm, and domestic gas stove, with four-language milestones, places, and sources. The gas-stove entry notes that the early record is not unique. The atlas now has 166 entries; these three have no photograph yet.",
+    "es": "Añadir el enrutador Wi-Fi, la alarma de humo y la cocina de gas doméstica, con hitos, lugares y fuentes en cuatro idiomas. La cocina de gas aclara que el registro temprano no es único. El atlas llega a 166 entradas; estas tres aún no tienen fotografía.",
+    "ja": "Wi-Fiルーター、煙感知警報器、家庭用ガスこんろを追加し、四言語の歴史上の節目、場所、出典を補った。ガスこんろは初期の記録が唯一ではないことを示す。全166項目となり、この3項目にはまだ写真がない。"
   }
 ]
