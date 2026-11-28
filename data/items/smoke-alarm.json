@@ -1,0 +1,111 @@
+{
+  "id": "smoke-alarm",
+  "name_zh": "烟雾报警器",
+  "name_en": "Smoke alarm",
+  "name_es": "Alarma de humo",
+  "name_ja": "煙感知警報器",
+  "category": "home",
+  "primary": "popularization",
+  "years": {
+    "invention": {
+      "year": 1939,
+      "precision": "year",
+      "ref": "Walter Jaeger of Switzerland developed an ionization chamber that responded to smoke rather than poison gas, later commercialized by Cerberus",
+      "ref_zh": "瑞士的 Walter Jaeger 做出对烟雾而非毒气产生响应的电离室，其后由 Cerberus 推向商业应用",
+      "ref_es": "El suizo Walter Jaeger desarrolló una cámara de ionización sensible al humo y no al gas tóxico, comercializada después por Cerberus",
+      "ref_ja": "スイスのワルター・イェーガーが毒ガスではなく煙に反応する電離箱を開発し、その後Cerberusが商業化した"
+    },
+    "patent": {
+      "year": 1969,
+      "precision": "year",
+      "ref": "Lyman Blackwell filed US 3,735,375 on 4 December 1969 for detecting small resistance changes in ionization-chamber devices used by home alarms",
+      "ref_zh": "Lyman Blackwell 于 1969 年 12 月 4 日申请美国专利 US 3,735,375，检测家用报警器所用电离室的微小电阻变化",
+      "ref_es": "El 4 de diciembre de 1969 Lyman Blackwell solicitó la patente US 3.735.375 para detectar pequeños cambios de resistencia en cámaras de ionización de alarmas domésticas",
+      "ref_ja": "1969年12月4日、ライマン・ブラックウェルが家庭用警報器の電離箱における微小な抵抗変化を検出する米国特許3,735,375を出願した"
+    },
+    "mass_production": {
+      "year": 1975,
+      "precision": "year",
+      "ref": "Statitrol began mass-producing the battery-powered SmokeGard 700 in 1975; BRK followed with its residential First Alert model in 1976",
+      "ref_zh": "Statitrol 于 1975 年开始量产电池供电的 SmokeGard 700，BRK 在 1976 年推出家用 First Alert 型号",
+      "ref_es": "Statitrol inició en 1975 la producción en serie del SmokeGard 700 a batería; BRK lanzó su First Alert doméstico en 1976",
+      "ref_ja": "Statitrolは1975年に電池式SmokeGard 700の量産を開始し、BRKは1976年に家庭用First Alertを発売した"
+    },
+    "popularization": {
+      "year": 1974,
+      "precision": "year",
+      "ref": "The 1974 edition of NFPA 74 recognized that one or two household smoke detectors could warn occupants earlier than heat detectors alone",
+      "ref_zh": "1974 年版 NFPA 74 认定，一至两只家用烟雾探测器可以比仅用热探测器更早向居住者发出警报",
+      "ref_es": "La edición de 1974 de la NFPA 74 reconoció que uno o dos detectores domésticos de humo podían avisar antes que los detectores de calor",
+      "ref_ja": "1974年版のNFPA 74は、家庭用煙感知器1～2台が熱感知器だけより早く居住者へ警報を出せると認めた"
+    }
+  },
+  "locations": [
+    {
+      "lat": 47.377,
+      "lng": 8.54,
+      "place_label_zh": "瑞士苏黎世地区（Jaeger 与 Cerberus 的电离探测研究）",
+      "place_label_en": "Zurich region, Switzerland (Jaeger and Cerberus ionization research)",
+      "place_label_es": "Región de Zúrich, Suiza (investigación de ionización de Jaeger y Cerberus)",
+      "place_label_ja": "スイス、チューリッヒ周辺（イェーガーとCerberusの電離検知研究）",
+      "kind": "invention",
+      "confidence": "region"
+    },
+    {
+      "lat": 39.729,
+      "lng": -104.831,
+      "place_label_zh": "美国科罗拉多州莱克伍德（Statitrol 的家用报警器生产）",
+      "place_label_en": "Lakewood, Colorado, USA (Statitrol home-alarm production)",
+      "place_label_es": "Lakewood, Colorado, EE. UU. (producción doméstica de Statitrol)",
+      "place_label_ja": "米国コロラド州レイクウッド（Statitrolの家庭用警報器生産）",
+      "kind": "production",
+      "confidence": "city"
+    }
+  ],
+  "confidence": "year",
+  "sources": [
+    {
+      "title": "US 3,353,170 — Ionization fire alarm system",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3353170",
+      "type": "patent",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "Fire alarm and communication systems — NBS Technical Note 964",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote964.pdf",
+      "type": "other",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "The Consumer Electronics Hall of Fame: BRK First Alert Smoke Alarm — IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-brk-first-alert-smoke-alarm",
+      "type": "news",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "The affordable home smoke alarm, Lyman Blackwell — Fire Science Reviews",
+      "url": "https://link.springer.com/article/10.1186/s40038-016-0015-0",
+      "type": "other",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "The Most Important Technological Breakthrough of the 20th Century — SFPE",
+      "url": "https://www.sfpe.org/publications/fpemagazine/fpearchives/2015q1/fpe2015q12",
+      "type": "other",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputed": false,
+  "summary_zh": "家用烟雾报警器把烟颗粒探测和警报做进独立装置。电离探测可追溯到 1939 年的瑞士研究，1969 年家用电路专利申请后，1975 年起出现可负担的电池式产品。",
+  "summary_en": "A home smoke alarm combines particle detection and a warning. Ionization sensing dates to 1939; affordable battery models followed a 1969 filing and 1975 production.",
+  "summary_es": "La alarma doméstica de humo reúne detección de partículas y aviso sonoro. La ionización se remonta a la investigación suiza de 1939; los modelos asequibles a batería siguieron a una solicitud de 1969 y a la producción de 1975.",
+  "summary_ja": "家庭用煙感知警報器は粒子検知と音による警報を一台にまとめる。電離式は1939年のスイスの研究にさかのぼり、1969年の家庭向け回路出願と1975年の生産を経て手頃な電池式が登場した。",
+  "notes": "本条以可独立安装的家用烟雾报警器为对象，不把楼宇消防系统中的探头、单纯热探测器或喷淋装置算作同一物件。电离式与光电式原理不同，但都通过烟颗粒而不是温度触发。1939 年是有文献支持的早期节点，不表示当时已有现代家用电池产品。",
+  "notes_en": "This entry covers a self-contained household smoke alarm, not a building-system detector head, heat detector, or sprinkler. Ionization and photoelectric models differ, but both respond to smoke particles rather than temperature. The 1939 date is a documented early milestone, not evidence of the modern battery product.",
+  "notes_es": "Esta ficha trata la alarma doméstica autónoma, no un detector de un sistema de edificio, un detector térmico ni un rociador. Los modelos de ionización y fotoeléctricos difieren, pero responden a partículas de humo y no a la temperatura. La fecha de 1939 es un hito documentado, no la del producto moderno a batería.",
+  "notes_ja": "本項目は単独で設置できる家庭用煙感知警報器を扱い、建物の火災報知設備の感知ヘッド、熱感知器、スプリンクラーは含めない。電離式と光電式は原理が異なるが、いずれも温度ではなく煙の粒子に反応する。1939年は記録のある初期の節目であり、現代の電池式製品が存在したことを意味しない。",
+  "tags": [
+    "electric"
+  ],
+  "updated": "2026-11-28"
+}

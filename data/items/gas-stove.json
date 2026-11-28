@@ -1,0 +1,92 @@
+{
+  "id": "gas-stove",
+  "name_zh": "家用燃气灶",
+  "name_en": "Domestic gas stove",
+  "name_es": "Cocina de gas doméstica",
+  "name_ja": "家庭用ガスこんろ",
+  "category": "kitchen",
+  "primary": "invention",
+  "years": {
+    "invention": {
+      "year": 1826,
+      "precision": "year",
+      "ref": "James Sharp, assistant manager of the Northampton Gas Company, designed gas stoves in 1826 and installed one in his home by 1828",
+      "ref_zh": "北安普顿煤气公司助理经理 James Sharp 于 1826 年设计燃气灶，并在 1828 年前安装于自己家中",
+      "ref_es": "James Sharp, subgerente de la Northampton Gas Company, diseñó cocinas de gas en 1826 e instaló una en su casa hacia 1828",
+      "ref_ja": "ノーザンプトン・ガス会社の副支配人ジェームズ・シャープは1826年にガスこんろを設計し、1828年までには自宅へ設置した"
+    },
+    "patent": null,
+    "mass_production": {
+      "year": 1834,
+      "precision": "year",
+      "ref": "With the patronage of Earl Spencer, Sharp began manufacturing gas cookers around 1834 after public demonstrations",
+      "ref_zh": "获得 Earl Spencer 赞助后，Sharp 在公开示范之后于 1834 年前后开始制造燃气灶",
+      "ref_es": "Con el patrocinio del conde Spencer, Sharp empezó a fabricar cocinas de gas hacia 1834 tras sus demostraciones públicas",
+      "ref_ja": "スペンサー伯爵の後援を得たシャープは、公開実演の後、1834年頃からガスこんろの製造を始めた"
+    },
+    "popularization": {
+      "year": 1855,
+      "precision": "year",
+      "ref": "Robert Bunsen’s 1855 atmospheric burner mixed gas with air before combustion, making a controllable domestic gas flame practical",
+      "ref_zh": "Robert Bunsen 1855 年的大气式燃烧器在燃烧前混合燃气与空气，使可控的家用燃气火焰变得实用",
+      "ref_es": "El quemador atmosférico de Robert Bunsen, de 1855, mezclaba gas y aire antes de la combustión y volvió práctico el control de la llama doméstica",
+      "ref_ja": "1855年のロベルト・ブンゼンの大気式バーナーは燃焼前にガスと空気を混合し、制御しやすい家庭用のガス炎を実用化した"
+    }
+  },
+  "locations": [
+    {
+      "lat": 52.24,
+      "lng": -0.902,
+      "place_label_zh": "英国英格兰北安普顿（Sharp 的设计、家用安装与示范）",
+      "place_label_en": "Northampton, England, UK (Sharp’s design, home installation, and demonstrations)",
+      "place_label_es": "Northampton, Inglaterra, Reino Unido (diseño, instalación doméstica y demostraciones de Sharp)",
+      "place_label_ja": "英国イングランド、ノーザンプトン（シャープの設計、自宅設置、公開実演）",
+      "kind": "invention",
+      "confidence": "city"
+    },
+    {
+      "lat": 49.398,
+      "lng": 8.672,
+      "place_label_zh": "德国巴登海德堡（Bunsen 的大气式燃烧器）",
+      "place_label_en": "Heidelberg, Baden, Germany (Bunsen’s atmospheric burner)",
+      "place_label_es": "Heidelberg, Baden, Alemania (quemador atmosférico de Bunsen)",
+      "place_label_ja": "ドイツ、バーデンのハイデルベルク（ブンゼンの大気式バーナー）",
+      "kind": "popularization",
+      "confidence": "city"
+    }
+  ],
+  "confidence": "year",
+  "sources": [
+    {
+      "title": "The Manufactured Gas Industry, Volume 1 — Historic England",
+      "url": "https://historicengland.org.uk/research/results/reports/8009/TheManufacturedGasIndustryVolume1",
+      "type": "other",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "Gasworks Profiles — CL:AIRE Wall documents",
+      "url": "https://claire.co.uk/phoca-download/1-publications-library/27-wall-documents.html?download=434%3Agasworks-profiles",
+      "type": "other",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "Heating & cooking with gas — National Gas",
+      "url": "https://www.nationalgas.com/sites/default/files/documents/Heating%20and%20Cooking%20with%20Gas.pdf",
+      "type": "other",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputed": true,
+  "summary_zh": "家用燃气灶把管道煤气接到封闭炉灶和炉口。1826 年 Sharp 在北安普顿设计并随后家用；1834 年前后开始制造，1855 年大气式燃烧器让火焰可控。",
+  "summary_en": "A domestic gas stove feeds piped gas to an enclosed cooker. Sharp designed one in 1826; manufacture began around 1834, and the 1855 burner made the flame controllable.",
+  "summary_es": "La cocina doméstica de gas conecta el gas canalizado a un horno cerrado y quemadores. Sharp diseñó una en Northampton en 1826; la fabricación comenzó hacia 1834 y el quemador atmosférico de 1855 hizo controlable la llama.",
+  "summary_ja": "家庭用ガスこんろは導管ガスを囲炉と口火へつなぐ。シャープは1826年にノーザンプトンで設計して自宅で使い、製造は1834年頃に始まった。1855年の大気式バーナーが炎を制御しやすくした。",
+  "notes": "家用燃气灶的早期试验不止一处：1824 年利物浦附近已有原始燃气炊具制造的记载，因此不能把 1826 年写成唯一发明年。本条采用 Sharp 可核验的设计、自宅安装、公开示范和生产赞助作为家用燃气烹饪的成形节点，并把 1855 年大气式燃烧器视为可控火焰成熟的技术条件。煤炉、柴灶、电热炉和电磁炉不在范围内。",
+  "notes_en": "Early gas-cooking trials were not unique: primitive gas cookers were reportedly made near Liverpool by 1824, so 1826 is not a sole invention date. This entry uses Sharp’s documented design, home installation, demonstrations, and patronage as the point when domestic gas cooking took shape, and the 1855 atmospheric burner as the basis of a controllable flame. Coal and wood ranges, resistance stoves, and induction cooktops are excluded.",
+  "notes_es": "Los ensayos iniciales no fueron únicos: hacia 1824 ya se mencionan cocinas de gas primitivas cerca de Liverpool, así que 1826 no es una fecha exclusiva. Esta ficha toma el diseño, la instalación doméstica, las demostraciones y el patrocinio documentados de Sharp como la consolidación de la cocina doméstica de gas, y el quemador atmosférico de 1855 como base de una llama controlable. Quedan fuera las cocinas de carbón o leña, las eléctricas de resistencia y las de inducción.",
+  "notes_ja": "初期の試みは一箇所ではない。1824年までにリバプール近郊で原始的なガス調理器が作られたという記録があるため、1826年を唯一の発明年にはできない。本項目では、記録のあるシャープの設計、自宅設置、公開実演、製造後援を家庭用ガス調理が形になった節目とし、1855年の大気式バーナーを制御しやすい炎の技術的条件とする。石炭・薪のレンジ、電気抵抗式コンロ、電磁調理器は対象外である。",
+  "tags": [
+    "cooking"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "wifi-router",
+  "name_zh": "Wi-Fi 路由器",
+  "name_en": "Wi-Fi router",
+  "name_es": "Enrutador Wi-Fi",
+  "name_ja": "Wi-Fiルーター",
+  "category": "digital",
+  "primary": "popularization",
+  "years": {
+    "invention": null,
+    "patent": {
+      "year": 1996,
+      "precision": "year",
+      "ref": "US 5,487,069, assigned to CSIRO and listing John O’Sullivan and colleagues, was granted for a wireless LAN that remains reliable in multipath indoor radio environments",
+      "ref_zh": "归属 CSIRO、发明人包括 John O’Sullivan 等人的美国专利 US 5,487,069 获批，针对多径室内环境中的可靠无线局域网",
+      "ref_es": "Se concede la patente estadounidense 5.487.069 a la CSIRO, con John O’Sullivan y colegas como inventores, para una LAN inalámbrica fiable en interiores con propagación multitrayecto",
+      "ref_ja": "CSIROに帰属し、ジョン・オサリバンらを発明者とする米国特許5,487,069が成立し、多重波伝搬の屋内環境でも信頼性を保つ無線LANを対象とした"
+    },
+    "mass_production": {
+      "year": 1997,
+      "precision": "year",
+      "ref": "IEEE approved IEEE Std 802.11-1997 on 26 June 1997, defining a common medium-access and physical-layer specification for wireless LANs",
+      "ref_zh": "IEEE 于 1997 年 6 月 26 日批准 IEEE Std 802.11-1997，统一无线局域网的介质访问控制与物理层规范",
+      "ref_es": "El 26 de junio de 1997 el IEEE aprobó IEEE Std 802.11-1997, que unificó el control de acceso al medio y la capa física de las redes locales inalámbricas",
+      "ref_ja": "1997年6月26日、IEEEがIEEE Std 802.11-1997を承認し、無線LANの媒体アクセス制御と物理層の共通仕様を定めた"
+    },
+    "popularization": {
+      "year": 1999,
+      "precision": "year",
+      "ref": "Apple introduced the AirPort base station and iBook Wi-Fi option in 1999, the year the Wi-Fi Alliance began consumer certification under the 802.11b generation",
+      "ref_zh": "1999 年 Apple 推出 AirPort 基站和 iBook 的 Wi-Fi 选配，同年 Wi-Fi 联盟开始面向消费者认证 802.11b 一代产品",
+      "ref_es": "En 1999 Apple presentó la base AirPort y la opción Wi-Fi del iBook, el mismo año en que la Wi-Fi Alliance inició la certificación de consumo de la generación 802.11b",
+      "ref_ja": "1999年、AppleがAirPortベースステーションとiBookのWi-Fiオプションを発表し、同年Wi-Fi Allianceが802.11b世代の一般向け認証を始めた"
+    }
+  },
+  "locations": [
+    {
+      "lat": -33.796,
+      "lng": 151.141,
+      "place_label_zh": "澳大利亚悉尼马斯菲尔德（CSIRO 无线局域网研究）",
+      "place_label_en": "Marsfield, Sydney, Australia (CSIRO wireless-LAN research)",
+      "place_label_es": "Marsfield, Sídney, Australia (investigación de la CSIRO sobre LAN inalámbricas)",
+      "place_label_ja": "オーストラリア、シドニーのマースフィールド（CSIROの無線LAN研究）",
+      "kind": "patent",
+      "confidence": "city"
+    },
+    {
+      "lat": 37.335,
+      "lng": -122.009,
+      "place_label_zh": "美国加利福尼亚州库比蒂诺（Apple AirPort 发布）",
+      "place_label_en": "Cupertino, California, USA (Apple AirPort launch)",
+      "place_label_es": "Cupertino, California, EE. UU. (presentación del AirPort de Apple)",
+      "place_label_ja": "米国カリフォルニア州クパティーノ（Apple AirPortの発表）",
+      "kind": "popularization",
+      "confidence": "city"
+    }
+  ],
+  "confidence": "year",
+  "sources": [
+    {
+      "title": "US 5,487,069 — Wireless LAN",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5487069",
+      "type": "patent",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "IEEE 802.11 Working Group timelines",
+      "url": "https://www.ieee802.org/11/Reports/802.11_Timelines.htm",
+      "type": "other",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "Apple AirPort product page, archived 1 March 2000",
+      "url": "https://web.archive.org/web/20000301151232/http://www.apple.com/airport/",
+      "type": "brand",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputed": false,
+  "summary_zh": "Wi-Fi 路由器把符合统一标准的无线局域网接入家庭。CSIRO 的关键美国专利 1996 年获批，IEEE 802.11 于 1997 年批准；1999 年 AirPort 等产品让无线基站进入家庭。",
+  "summary_en": "A Wi-Fi router brings a standards-based wireless LAN into the home. CSIRO’s key US patent was granted in 1996 and IEEE 802.11 was approved in 1997; AirPort helped bring base stations home in 1999.",
+  "summary_es": "El enrutador Wi-Fi lleva a casa una red local inalámbrica basada en normas comunes. La patente clave de la CSIRO se concedió en 1996 y el IEEE aprobó 802.11 en 1997; AirPort ayudó a popularizar las estaciones base en 1999.",
+  "summary_ja": "Wi-Fiルーターは共通規格の無線LANを家庭へ持ち込む。CSIROの重要な米国特許は1996年に成立し、IEEE 802.11は1997年に承認された。1999年にはAirPortなどが基地局を家庭へ広めた。",
+  "notes": "本条记录的是符合 IEEE 802.11 并由家用基站接入的无线局域网，不把无线电通信本身、有线以太网或蓝牙归入同一发明。1996 年专利是室内高速无线局域网的关键技术节点，不是唯一先行研究；1999 年标志消费产品进入市场，也不等于全球家庭同步普及。",
+  "notes_en": "This entry covers IEEE 802.11 wireless LANs reached through a home base station, not radio itself, wired Ethernet, or Bluetooth. The 1996 patent is a key indoor high-speed WLAN milestone, not the only precursor; 1999 marks consumer products, not simultaneous worldwide adoption.",
+  "notes_es": "Esta ficha cubre las LAN inalámbricas IEEE 802.11 conectadas mediante una estación base doméstica, no la radio en sí, Ethernet por cable ni Bluetooth. La patente de 1996 es un hito técnico, no el único antecedente; 1999 marca la llegada de productos de consumo, no una adopción mundial simultánea.",
+  "notes_ja": "本項目は家庭用基地局で接続するIEEE 802.11無線LANを扱い、無線通信そのもの、有線イーサネット、Bluetoothは含めない。1996年の特許は高速な屋内無線LANの重要な節目であり、唯一の先行研究ではない。1999年は一般向け製品の登場を示し、世界中の家庭へ同時に普及したことを意味しない。",
+  "tags": [
+    "computing",
+    "media"
+  ],
+  "updated": "2026-11-28"
+}
